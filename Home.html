@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Marcelo Correa | WDD 130</title>
+    <meta name="description" content="Week 06. This project would be the official website of Precicor, a factory of electronic scales.">
+    <meta name="author" content="Marcelo Eduardo Correa">
+    <link rel="stylesheet" href="styles/Precicor.css">
+    <script src="scripts/precicor.js" defer></script>
+  </head>
+
+  <body>
+    <header class="main-header">
+        <div class="header-top">
+            <div class="header-logo-container">
+                <!-- Imagen verificada con loading="lazy" -->
+                <img src="images/precicor.webp" alt="Logotipo Precicor" class="header-branding-logo" width="60" height="60" loading="lazy">
+            </div>
+            <div class="header-title-container">
+                <h1>PRECICOR SCALES</h1>
+            </div>
+        </div>
+
+        <div class="header-bottom-bar">
+            <button id="menu" aria-label="Toggle menu"></button>
+            <nav class="task-bar navigation">
+                <ul>
+                    <li><a href="Home.html">HOME</a></li>
+                    <li><a href="catalog.html">CATALOG</a></li>
+                    <li><a href="contact.html">CONTACT US</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h2>Home</h2>
+        <div class="hero-container">
+            <picture class="hero-picture"> 
+                <source srcset="images/camion.webp" media="(min-width: 1000px)"> 
+                <!-- Imagen principal verificada con loading="lazy" -->
+                <img src="images/scale_barra.webp" width="400" height="200" class="hero-img" alt="Precicor scale installation" loading="lazy">
+            </picture>
+
+            <div class="hero-overlay-cards">
+                <div class="data-section">
+                    <div class="data-card">
+                        <h2>PRECICOR SCALES</h2>
+                        <p><strong>WHO WE ARE:</strong> In 1928, Pedro Datta founded a company that became synonymous with trust and quality. This longevity of over 90 years guarantees our reliability, quality, and prestige. We are dedicated to the manufacture and repair of scales and weighing equipment throughout our country and neighboring countries. Today, as always, we continue to work with the same artisanal dedication as in our beginnings, but modernized with cutting-edge technology, resulting in products of exceptional quality. So when it comes to weighing… trust in our more than 90 years of experience.</p>
+                    </div>
+                </div>
+
+                <div class="weather-section">
+                    <div class="weather-card">
+                        <h2>THE SERVICES WE PROVIDE</h2>
+                        <p><strong>*</strong> Repair of scales and balances of all makes and models.</p>
+                        <p><strong>*</strong> Calibration of scales and balances with standard weights.</p>
+                        <p><strong>*</strong> Periodic verification.</p>
+                        <p><strong>*</strong> Compliance of scales with current standards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+      <p id="year"></p>
+      <p id="last-modified-date"></p>
+      <nav class="sociallinks">
+        <!-- Redes sociales verificadas con loading="lazy" -->
+        <a href="https://facebook.com" target="_blank" rel="noopener">
+            <img src="images/facebook.webp" alt="Facebook de Precicor" width="32" height="32" loading="lazy">
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener">
+            <img src="images/instagram.webp" alt="Instagram de Precicor" width="32" height="32" loading="lazy">
+        </a>
+        <a href="https://whatsapp.com" target="_blank" rel="noopener">
+            <img src="images/whatsapp.webp" alt="Whatsapp de Precicor" width="32" height="32" loading="lazy">
+        </a>
+      </nav>
+    </footer>    
+  </body>
+</html>

@@ -1,0 +1,80 @@
+
+
+
+
+:root {
+    --primary-color: hsl(91, 100%, 50%);   
+    --secondary-color: #2E4053; 
+    --bg-color: #261631;       
+    --white: #ffffff;
+}
+
+
+body {
+    font-family: 'Roboto', sans-serif; 
+    background-color: var(--bg-color); 
+    color: var(--secondary-color);
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+header, footer {
+    text-align: center;
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+/* Estilos de Tipografía del Plan */
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif; 
+    color: var(--primary-color);            
+}
+
+h1 {
+    margin-top: 0;
+}
+
+
+.plan-section {
+    background-color: var(--white);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+
+.color-box {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+    border-radius: 4px;
+    margin-right: 8px;
+    border: 1px solid #ccc;
+}
+
+.color-primary { background-color: hsl(91, 100%, 50%); }
+.color-secondary { background-color: #2E4053; }
+.color-accent { background-color: #261631; }
+
+
+.wireframe-desc {
+    background-color: #f0f0f0;
+    padding: 15px;
+    margin-top: 15px;
+    border-left: 5px solid var(--primary-color);
+    border-radius: 4px;
+}
